@@ -1,0 +1,203 @@
+/* ============================================================
+   Junta de vecino  · styles.css
+   Autor: (Oliver Drullard)   
+   Guía de estilo: Figma → Junta de vecino / Style guide
+   
+   ============================================================ */
+
+/* =================== Estilos para la section de action del recibo=========================*/
+
+.section-action-recibo{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin-left: 60px;
+    margin-top: 20px;
+    
+}
+
+.p-titulo-comprovante{
+    font-size: 18.5px;
+    font-weight: bold;
+    color: #1F2430;
+}
+
+.p-info-estado{
+    font-size: 12.5px;
+    color: #5B6472;
+}
+
+/* Estilos par los botones de action  */
+.boton-action{
+    width: 145.8px;
+    height: 35.8px;
+    font-size: 12.5px;
+    font-weight: bold;
+    color: #0F7A38;
+    border: 1px solid #BFE3CD;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+/* =================== Estilos para el recibo =========================*/
+
+.section-info-recibo{
+    width: fit-content;
+    margin: 10px auto;
+    flex: 1;
+
+    width: 600px;
+    height: 525.1px;
+    border: 1px solid #E3E6EB;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 10px;
+
+}
+.div-cabecera-recibo{
+    display: flex;
+    justify-content: space-between;
+}
+.p-cabecera-recibo{
+    font-size: 16.8px;
+    font-weight: bold;
+    color: #0F7A38;
+}
+.p-info-sector{
+    font-size: 11.2px;
+    color: #5B6472;
+}
+.p-titulo-folio{
+    font-size: 10.6px;
+    font-weight: bold;
+    color: #98A0AE;
+}
+.p-RG-folio{
+    font-size: 14.4px;
+    font-weight: bold;
+    color: #0F7A38; 
+}
+.div-info-folio{
+    text-align: center;
+}
+
+.div-estado-pago{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 25%;
+    
+}
+.icono-verificado{
+    width: 52px;
+    margin-bottom: 10px;
+}
+.texto-aprovado{
+    font-family: 19.2px;
+    font-weight: bold;
+    color: #0F7A38;
+    margin-top: 5px;
+}
+.informacio-preriodo{
+    font-size: 12.2px;
+    color: #5B6472;
+    margin-top: 2px;
+}
+.div-prueba-recibo{
+    color:#0F7A38;
+}
+
+.monto-pagar{
+    font-size: 35.2px;
+    font-weight: bold;
+    color: #0F7A38;
+    margin-top: 10px;
+}
+
+.div-sello-verificacion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 118.9px;
+    height: 18.4px;
+    margin-top: 15px;
+    border-radius: 50%;
+    background-color: #E7F6ED;
+    font-size: 9.6px;
+    font-weight: bold;
+    color: #0F7A38;
+}
+/* tabla de datos */
+
+table{
+    width: 100%;
+    margin-top: 20px;
+
+}
+.tabla-datos-tr{
+    font-size: 12.5px;
+    
+}
+
+.tabla-datos-td-titulo{
+    font-size: 12.5px;
+    color: #5B6472;
+    padding: 10px;
+    
+}
+.div-prueba-recibo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 570px;
+    height: 38.9px;
+    margin-top: 20px;
+    border: 1px solid #BFE3CD;
+    border-radius: 10px;
+    background-color: #F6FAF7;
+
+    font-size: 11.5px;
+    color: #0F7A38;
+}
+
+/* =================== Estilos para la section de informacion adicional y transparencia =========================*/
+.section-informacion-de-transparencia{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    height: 70px;
+    margin-left: 60px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #BFE3CD;
+    border-radius: 10px;
+    background-color: #E7F6ED;
+
+}
+
+.p-pregunta-information{
+    font-size: 13.6px;
+    font-weight: bold;
+    color:#0F7A38;
+}
+
+.p-info-relevante{
+    font-size: 11.8px;
+    color: #5B6472;
+}
+
+.boton-ver-transparencia{
+    width: 230.3px;
+    height: 37.2px;
+    font-size: 12.8px;
+    font-weight: bold;
+    color: #4A3600;
+    border: none;
+    border-radius: 10px;
+    background-color: #F5B700;
+}

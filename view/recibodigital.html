@@ -10,7 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
 
-    <link rel="stylesheet" href="../public/css/styles.css">
+    <link rel="stylesheet" href="../public/css/stylesrelativos.css">
+    <link rel="stylesheet" href="../public/css/recibodigital.css">
     <title>Recibo digital</title>
 </head>
 <body>
@@ -36,70 +37,74 @@
             </nav>
         </header>
         <!--===================================== FIN DE LA NAVEGACIÓN =================================-->
-
         <main>
-            <section>
-                <p>Comprobante Oficial de Pago</p>
-                <p>Tu pago ha sido registrado y conciliado exitosamente en el sistema comunal.</p>
-                <button>🖨️ Imprimir Recibo</button>
-                <button>📥 Descargar PDF</button>
-                <button>✉️ Enviar a mi correo</button>
-            </section>
-            <section>
+            <section class="section-action-recibo">
                 <div>
-                    <div>
-                    <p>🌻 Junta de Vecinos Los Girasoles</p>
-                    <p>RNC: 4-01-98765-2 · Sector Los Girasoles, Santo Domingo, R.D.</p>
-                    </div>
-                    <div>
-                        <p>FOLIO OFICIAL</p>
-                        <p>RG-432 234 234</p>
-                    </div>
+                    <p class="p-titulo-comprovante">Comprobante Oficial de Pago</p>
+                    <p class="p-info-estado">Tu pago ha sido registrado y conciliado exitosamente en el sistema comunal.</p>
                 </div>
                 <div>
-                    <img src="../public/recursos/Icon/icon-icons.svg" alt="Icono chect" style="width: 35px;">
-                    <p>¡Pago Recibido y Validado!</p>
-                    <p>Cuota de Mantenimiento · Periodo Agosto 2026</p>
-                    <p>$300.00 DOP</p>
+                    <button class="boton-action">🖨️ Imprimir Recibo</button>
+                    <button class="boton-action">📥 Descargar PDF</button>
+                    <button class="boton-action">✉️ Enviar a mi correo</button>
+                </div>
+            </section>
+            <section class="section-info-recibo">
+                <div class="div-cabecera-recibo">
                     <div>
+                        <p class="p-cabecera-recibo">🌻 Junta de Vecinos Los Girasoles</p>
+                        <p class="p-info-sector">RNC: 4-01-98765-2 · Sector Los Girasoles, Santo Domingo, R.D.</p>
+                    </div>
+                    <div class="div-info-folio">
+                        <p class="p-titulo-folio">FOLIO OFICIAL</p>
+                        <p class="p-RG-folio">RG-432 234 234</p>
+                    </div>
+                </div>
+                <div class="div-estado-pago">
+                    <img class="icono-verificado" src="../public/recursos/Icon/icon-icons.svg" alt="Icono chect">
+                    <p class="texto-aprovado">¡Pago Recibido y Validado!</p>
+                    <p class="informacio-preriodo">Cuota de Mantenimiento · Periodo Agosto 2026</p>
+                    <p class="monto-pagar">$300.00 DOP</p>
+                    <div class="div-sello-verificacion">
                         <p>Sello Digital Verificado</p>
                     </div>
                 </div>
                 <table>
                     <tbody>
-                        <tr>
-                            <td>Residente</td>
+                        <tr class="tabla-datos-tr">
+                            <td class="tabla-datos-td-titulo">Residente</td>
                             <td><b>María Fernández</b>(Casa #14, Manzana B)</td>
                         </tr>
-                        <tr>
-                            <td>Fecha y hora de emisión</td>
+                        <tr class="tabla-datos-tr">
+                            <td class="tabla-datos-td-titulo">Fecha y hora de emisión</td>
                             <td>12 de agosto de 2026 · 09:41 AM</td>
                         </tr>
-                        <tr>
-                            <td>Medio de pago</td>
+                        <tr class="tabla-datos-tr">
+                            <td class="tabla-datos-td-titulo">Medio de pago</td>
                             <td>Tarjeta Visa Débito (· · · · 4821) · Ref. TXN-8921102</td>
                         </tr>
-                        <tr>
-                            <td>Desglose</td>
+                        <tr class="tabla-datos-tr">
+                            <td class="tabla-datos-td-titulo">Desglose</td>
                             <td>Cuota base ($250) + Fondo seguridad ($40) + Áreas comunes ($10)</td>
                         </tr>
-                        <tr>
-                            <td>Emisor responsable</td>
+                        <tr class="tabla-datos-tr">
+                            <td class="tabla-datos-td-titulo">Emisor responsable</td>
                             <td>Carlos Rodríguez · Tesorero Oficial Junta Los Girasoles</td>
                         </tr>
                     </tbody>
                 </table>
-                <div>
+                <div class="div-prueba-recibo">
                     <p>🌱 Este recibo digital constituye prueba fehaciente de pago para todas las asambleas y derechos vecinales.</p>
                 </div>
             </section>
-            <section>
+            <section class="section-informacion-de-transparencia">
                 <div>
-                    <p>¿Quieres ver en qué se está invirtiendo tu cuota?</p>
-                    <p>Cada peso recaudado se refleja con facturas y comprobantes públicos en el portal de rendición de cuentas.</p>
+                    <p class="p-pregunta-information">¿Quieres ver en qué se está invirtiendo tu cuota?</p>
+                    <p class="p-info-relevante">Cada peso recaudado se refleja con facturas y comprobantes públicos en el portal de rendición de cuentas.</p>
                 </div>
-                <button>Ver en qué se gastó tu dinero → </button>
+                <button class="boton-ver-transparencia">Ver en qué se gastó tu dinero → </button>
             </section>
+            
         </main>
         <footer>@Copiray Junta Los Girasoles</footer>
     </div>
